@@ -1,12 +1,32 @@
 # BD Bangla Invoice
 
-Proper Bangla PDF invoices for Bangladeshi WooCommerce shops — no broken conjuncts.
+Beautiful Bangla PDF invoices for WooCommerce with a built-in Bangla font.
 
-- Bangla numerals and amount in words (lakh/crore system)
-- A4 and 80mm thermal layouts, packing slip, bulk print
-- Invoice attached to order emails; customers can download their own
+**Version:** 1.3.0 · **Author:** [Md. Rabby Islam](https://smrabby.com) · **License:** GPLv2 or later
 
-Free and open source (GPL-2.0-or-later). Demo: https://bdplugins.smrabby.com
-Author: Md. Rabby Islam — https://smrabby.com
+## Features
 
-Note: the release zip bundles mPDF under `lib/vendor/`; this repository keeps the plugin source only (see `.gitignore`).
+- Correct Bangla rendering in PDF (built-in Hind Siliguri font), Bangla numerals, amount in words
+- A4 and 80mm thermal invoice sizes, packing slips, bulk print
+- Unlimited payment methods (bKash, Nagad, Rocket, bank…) with instructions and QR codes
+- Payment method cards on checkout and thank-you pages
+- Owner/cashier signature image and name on invoices
+- Design templates (Classic, Modern, Minimal), primary colour picker, live preview
+- Invoice PDF attached to order emails
+- Settings export/import (JSON), EN/BN language toggle
+
+## Installation
+
+1. Upload the plugin folder to `/wp-content/plugins/` or install the zip from **Plugins → Add New → Upload**.
+2. Activate **BD Bangla Invoice**.
+3. Go to **BD Plugins → BD Bangla Invoice** and set shop details, payment methods and design.
+
+## Requirements
+
+- WordPress 6.0+, WooCommerce 8.0+, PHP 7.4+
+
+## Support
+
+- WhatsApp: https://wa.me/8801306968286
+- Email: rabbyislam.tech@gmail.com
+- Website: https://smrabby.com
