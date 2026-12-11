@@ -4,7 +4,7 @@ Tags: woocommerce, invoice, pdf invoice, bangla, bangladesh
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -46,6 +46,9 @@ Yes, choose the 80mm invoice from the order page.
 3. Thermal invoice
 
 == Changelog ==
+
+= 1.3.1 =
+* English translations completed for the settings export/import box.
 
 = 1.3.0 =
 * Settings export/import (JSON); EN/BN language toggle; Overview analytics and language switcher.
