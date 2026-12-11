@@ -2,7 +2,7 @@
 
 Beautiful Bangla PDF invoices for WooCommerce with a built-in Bangla font.
 
-**Version:** 1.3.2 · **Author:** [Md. Rabby Islam](https://smrabby.com) · **License:** GPLv2 or later
+**Version:** 1.3.4 · **Author:** [Md. Rabby Islam](https://smrabby.com) · **License:** GPLv2 or later
 
 ## Features
 
