@@ -3,7 +3,7 @@
  * Plugin Name:       BD Bangla Invoice – PDF Invoices for WooCommerce
  * Plugin URI:        https://bdplugins.smrabby.com
  * Description:       Beautiful Bangla PDF invoices for WooCommerce: correct Bangla font built in, Bangla numerals, amount in words, A4 and 80mm thermal sizes, packing slips, email attachment and bulk print.
- * Version:           1.3.2
+ * Version:           1.3.4
  * Author:            Md. Rabby Islam
  * Author URI:        https://smrabby.com
  * License:           GPL-2.0-or-later
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BDBI_VERSION', '1.3.2' );
+define( 'BDBI_VERSION', '1.3.4' );
 define( 'BDBI_DIR', plugin_dir_path( __FILE__ ) );
 
 function bdbi_settings() {
@@ -378,24 +378,24 @@ add_filter( 'woocommerce_email_attachments', function ( $attachments, $email_id,
 /* ---------- BD Plugins shared admin menu ---------- */
 if ( ! function_exists( 'bdplugins_register_parent_menu' ) ) {
 	function bdplugins_register_parent_menu() {
-		if ( isset( $GLOBALS['admin_page_hooks']['bd-bangla-invoice'] ) ) {
+		if ( isset( $GLOBALS['admin_page_hooks']['bd-plugins'] ) ) {
 			return;
 		}
 		add_menu_page(
 			__( 'BD Plugins', 'bd-bangla-invoice' ),
 			__( 'BD Plugins', 'bd-bangla-invoice' ),
 			'manage_woocommerce',
-			'bd-bangla-invoice',
+			'bd-plugins',
 			'bdplugins_overview_page',
 			'dashicons-store',
 			56
 		);
 		add_submenu_page(
-			'bd-bangla-invoice',
+			'bd-plugins',
 			__( 'Overview', 'bd-bangla-invoice' ),
 			__( 'Overview', 'bd-bangla-invoice' ),
 			'manage_woocommerce',
-			'bd-bangla-invoice',
+			'bd-plugins',
 			'bdplugins_overview_page'
 		);
 	}
@@ -507,14 +507,14 @@ if ( ! function_exists( 'bdplugins_register_parent_menu' ) ) {
 add_action( 'admin_menu', function () {
 	bdplugins_register_parent_menu();
 	add_submenu_page(
-		'bd-bangla-invoice',
+		'bd-plugins',
 		__( 'BD Bangla Invoice', 'bd-bangla-invoice' ),
 		__( 'BD Bangla Invoice', 'bd-bangla-invoice' ),
 		'manage_woocommerce',
 		'bd-bangla-invoice',
 		'bdbi_settings_page'
 	);
-} );
+}, 20 );
 
 add_action( 'admin_init', function () {
 	register_setting( 'bdbi', 'bdbi_settings', 'bdbi_sanitize_settings' );
